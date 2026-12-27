@@ -4,7 +4,7 @@
 
 ## 받기
 
-**[업무 비서 1.0.1 받기](https://github.com/arago-popo/work-assistant/raw/main/download/work-assistant-1.0.1-win.zip)** (윈도우 10, 11)
+**[업무 비서 1.2.1 받기](https://github.com/arago-popo/work-assistant/raw/main/download/work-assistant-1.2.1-win.zip)** (윈도우 10, 11)
 
 1. 압축 파일을 풉니다.
 2. 폴더 안의 "업무비서"를 두 번 누릅니다. 함께 있는 WebView2Loader.dll은 같은 폴더에 두세요.
